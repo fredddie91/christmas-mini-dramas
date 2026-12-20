@@ -1,6 +1,6 @@
-# Christmas Mini Dramas: VideoExpress Workflow v2.0.0
+# The 2026 Christmas Mini Dramas: VideoExpress Workflow v2.0.0
 
-**Upload one photo of yourself, name a story, and get back a Christmas 3D cartoon mini drama starring you. Want another look? Ask for Realistic, Anime, Comic book, Watercolor, 2D cartoon or any style you can describe.**
+**Create a beautiful chubby 3D character that has a Christmas feel, name a story, and get back a Christmas 3D cartoon mini drama starring a chubby 3D character. Want another look? Ask for Realistic, Anime, Comic book, Watercolour, 2D cartoon or any style you can describe.**
 
 Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It converts your photo into a character in your chosen style (a feature-film-quality 3D cartoon by default; other styles on request) that keeps your likeness, keeps that character the same in every shot, writes a fast hook-first story with heart, gives every character a voice designed in words (no cloning, no uploads), and dresses the whole thing for Christmas unless you pick another theme. Then it generates every shot, cuts the dead air on the timeline and exports a 1080×1920 MP4 for TikTok, Reels and Shorts. No audits, no approval stops: one reply from you, one finished video back.
 
